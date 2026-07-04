@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clarify Work Needs"
+  short_description: "Privacy-safe workflow discovery."
+  default_prompt: "Use $clarify-work-needs to interview me, clarify what I need, and choose three privacy-safe first workflows."
